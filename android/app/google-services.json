@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "728242234490",
+    "project_id": "luma2-b50a2",
+    "storage_bucket": "luma2-b50a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728242234490:android:bb250fd7d5b928a00247c3",
+        "android_client_info": {
+          "package_name": "com.example.luma_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrxhGu_vi13aFtLipL9QIz53WIs2nV3y8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
